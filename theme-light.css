@@ -1,0 +1,51 @@
+/**
+ * Light theme overrides – applied when data-bs-theme="light" on <html>
+ */
+[data-bs-theme="light"] body {
+    background-color: #f0f2f5 !important;
+    color: #1a1d21 !important;
+}
+[data-bs-theme="light"] .navbar-cyber {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border-bottom-color: #004e92 !important;
+}
+[data-bs-theme="light"] .card-cyber,
+[data-bs-theme="light"] .stat-card,
+[data-bs-theme="light"] .chart-container,
+[data-bs-theme="light"] .sidebar {
+    background: #fff !important;
+    border-color: rgba(0, 78, 146, 0.35) !important;
+    color: #1a1d21 !important;
+}
+[data-bs-theme="light"] .sidebar {
+    background: #f8f9fa !important;
+}
+[data-bs-theme="light"] .stat-value { color: #0d6efd !important; }
+[data-bs-theme="light"] .stat-label,
+[data-bs-theme="light"] .settings-row-label,
+[data-bs-theme="light"] .settings-row-desc { color: #333 !important; }
+[data-bs-theme="light"] .settings-row-desc { color: #666 !important; }
+[data-bs-theme="light"] h2, [data-bs-theme="light"] h5,
+[data-bs-theme="light"] .settings-section h5 { color: #004e92 !important; }
+[data-bs-theme="light"] .text-muted { color: #6c757d !important; }
+[data-bs-theme="light"] .profile-dropdown-menu {
+    background: #fff !important;
+    border-color: rgba(0, 78, 146, 0.3) !important;
+}
+[data-bs-theme="light"] .profile-dropdown-username { color: #1a1d21 !important; }
+[data-bs-theme="light"] .profile-dropdown-item { color: #333 !important; }
+[data-bs-theme="light"] .profile-dropdown-item:hover {
+    background: rgba(0, 78, 146, 0.1) !important;
+    color: #004e92 !important;
+}
+[data-bs-theme="light"] .nav-link-cyber { color: #004e92 !important; }
+[data-bs-theme="light"] .nav-link-cyber:hover,
+[data-bs-theme="light"] .nav-link-cyber.active {
+    color: #0d6efd !important;
+    background: rgba(0, 78, 146, 0.08) !important;
+}
+[data-bs-theme="light"] .table-dark {
+    --bs-table-bg: #f8f9fa;
+    --bs-table-color: #1a1d21;
+    --bs-table-hover-bg: rgba(0, 78, 146, 0.06);
+}

@@ -1,0 +1,200 @@
+/**
+ * Profile dropdown styling shared across the Fraud Analyst workspace.
+ */
+
+:root {
+    --profile-blue: #004e92;
+    --profile-blue-dark: #000428;
+    --profile-accent: #00d4ff;
+    --profile-bg: rgba(15, 25, 45, 0.98);
+    --profile-border: rgba(0, 194, 255, 0.35);
+    --profile-text: #fff;
+    --profile-text-muted: rgba(255, 255, 255, 0.9);
+}
+
+.profile-dropdown-wrapper {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.profile-avatar-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    background: transparent;
+    border: 1px solid rgba(0, 194, 255, 0.4);
+    border-radius: 9999px;
+    color: var(--profile-text);
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.profile-avatar-btn:hover,
+.profile-avatar-btn:focus,
+.profile-avatar-btn.show {
+    background: rgba(0, 78, 146, 0.4);
+    border-color: var(--profile-accent);
+    box-shadow: 0 0 12px rgba(0, 255, 255, 0.2);
+    color: var(--profile-text);
+    outline: none;
+}
+
+.profile-avatar-btn::after {
+    display: none;
+}
+
+.profile-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: linear-gradient(145deg, var(--profile-blue), var(--profile-blue-dark));
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: var(--profile-text);
+    font-size: 0.9rem;
+}
+
+.profile-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.profile-chevron {
+    font-size: 0.65rem;
+    opacity: 0.8;
+    transition: transform 0.2s;
+}
+
+.profile-avatar-btn[aria-expanded="true"] .profile-chevron {
+    transform: rotate(180deg);
+}
+
+/* Menu: hidden by default, shown with .show */
+.profile-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 220px;
+    padding: 0;
+    margin: 0.5rem 0 0;
+    list-style: none;
+    background: var(--profile-bg);
+    border: 1px solid var(--profile-border);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    z-index: 1050;
+}
+
+.profile-dropdown-menu.show {
+    display: block;
+}
+
+.profile-dropdown-menu li {
+    list-style: none;
+}
+
+.profile-dropdown-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+}
+
+.profile-dropdown-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: linear-gradient(145deg, var(--profile-blue), var(--profile-blue-dark));
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--profile-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+
+.profile-dropdown-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 0;
+}
+
+.profile-dropdown-username {
+    color: var(--profile-text);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.profile-role-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0.15rem 0.5rem;
+    border-radius: 6px;
+    width: fit-content;
+}
+
+.profile-role-analyst {
+    background: rgba(0, 194, 255, 0.2);
+    color: var(--profile-accent);
+    border: 1px solid rgba(0, 194, 255, 0.5);
+}
+
+.profile-divider {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 0;
+}
+
+.profile-dropdown-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0.6rem 1rem;
+    color: var(--profile-text-muted);
+    font-size: 0.9rem;
+    text-decoration: none;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    box-sizing: border-box;
+}
+
+.profile-dropdown-item:hover {
+    background: rgba(0, 78, 146, 0.35);
+    color: var(--profile-text);
+}
+
+.profile-dropdown-logout {
+    color: rgba(255, 150, 150, 0.95);
+}
+
+.profile-dropdown-logout:hover {
+    background: rgba(180, 50, 50, 0.25);
+    color: #ff8888;
+}
+
+.profile-dropdown-wrapper .dropdown {
+    position: relative;
+}
+
+@media (max-width: 767.98px) {
+    .profile-avatar {
+        width: 2rem;
+        height: 2rem;
+        font-size: 0.8rem;
+    }
+    .profile-dropdown-menu {
+        min-width: 200px;
+    }
+}

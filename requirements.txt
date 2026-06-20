@@ -1,0 +1,12 @@
+Flask
+Werkzeug
+scikit-learn
+pandas
+numpy
+plotly
+dash
+reportlab
+imbalanced-learn
+joblib
+Flask-Login
+gunicorn
